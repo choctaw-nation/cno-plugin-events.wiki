@@ -1,5 +1,14 @@
 Written in Typescript and OOP, it should be a pretty similar interface as the ACF classes written in PHP.
 
+This logic is registered as `choctaw-events-add-to-calendar` when the plugin is loaded, and while it is already enqueued in `single-choctaw-events.php`, it could be enqueued anywhere if you need the logic somewhere outside of the singles. 
+
+```php
+wp_enqueue_script('choctaw-events-add-to-calendar');
+```
+
+Since you'll need to modify/extend/rebuild the Typescript files (could also be vanilla JS to remove the need for compile step), here's an overview of the two classes that power the logic:
+
+
 ## class-event-constructor.ts
 
 - Essentially, this parent class handles getting all of the Event's data from the DOM and logs any errors to the console.
