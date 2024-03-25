@@ -4,10 +4,16 @@ Based (loosely) off [The Events Calendar](https://theeventscalendar.com/), but w
 
 Here's a quick overview of what's going on:
 - This plugin uses 1 CPT, Events, to handle event posts, alongside ACF Pro and Bootstrap.
+- Registers 2 Image sizes: `choctaw-events-preview` and `choctaw-events-single`
 - **It gives you the "Add to Calendar" JS logic for free!**
 - Comes with a JSON file for adding "Venues" taxonomy and ACF classes to the Event *(not installed by default)*.
 - This plugin uses the `ChoctawNation\Events` namespace to prevent naming conflicts, and you should see both "ChoctawNation" as a `@package` tag and "Events" as a `@subpackage` in the files' header comment blocks.
 - This plugin, like others, is initialized with the `Plugin_Loader` class.
+
+## Image Sizes:
+Both image sizes are registered as 2x, 16:9 sizes.
+- `choctaw-events-preview` registers 1392x784
+- `choctaw-events-single` registers 2592x1458
 
 ## Dependencies
 
